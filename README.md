@@ -7,5 +7,5 @@ Feature 1: Search students by ID.
 
 Feature status: Completed.
 
-Feature 2 : Organizing notes 
+Feature 2: Add student email information
 
